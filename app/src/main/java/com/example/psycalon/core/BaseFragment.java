@@ -13,13 +13,12 @@ import androidx.lifecycle.ViewModelProvider;
  *
  * @param <T> the ViewModel type of the screen.
  */
-public abstract class BaseFragment<T extends BaseViewModel, string> extends Fragment {
+public abstract class BaseFragment<T extends BaseViewModel> extends Fragment {
 
     /**
      * The navigation host for managing fragment navigation.
      */
     protected NavigationHost navigationHost;
-    protected final string TAG = (string) getClass().getSimpleName();
     /**
      * The ViewModel of this screen. Assign it with {@link #getViewModel(Class)}.
      */

@@ -28,7 +28,7 @@ public class User implements Serializable, Identifiable {
     private boolean isAdmin;
 
     /// profile picture as a WebP base64 string, or null if the user has none
-    /// @see com.example.testapp.utils.ImageUtil
+    /// @see com.example.testapp.utils..ImageUtil
     private String imageBase64;
 
     /// Empty constructor, required by Firebase to convert documents to objects.
